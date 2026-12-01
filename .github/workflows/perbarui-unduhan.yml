@@ -1,4 +1,5 @@
 name: Perbarui halaman unduhan
+# Jadwal cron didaftarkan ulang 1 Des 2026 — push kecil supaya GitHub membaca ulang jadwal.
 
 on:
   schedule:
