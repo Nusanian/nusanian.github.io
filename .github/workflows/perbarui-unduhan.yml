@@ -1,0 +1,27 @@
+name: Perbarui halaman unduhan
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Perbarui halaman unduhan
+        run: python3 scripts/perbarui_unduhan.py
+      - name: Commit bila ada perubahan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add elnux/index.html nukids/index.html
+          git diff --cached --quiet || git commit -m "Perbarui halaman unduhan otomatis"
+          git push

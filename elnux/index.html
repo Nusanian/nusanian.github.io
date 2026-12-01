@@ -24,7 +24,7 @@
   ul,ol{line-height:1.65;color:#33473a;padding-left:22px;margin:0}
   li{margin-bottom:6px}
   .catatan{background:#fefce8;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.55;color:#713f12}
-  .kembali{display:inline-block;margin:14px 0 0;color:var(--hijau-terang);text-decoration:none;font-weight:700}
+  .kembali{display:inline-block;margin:30px 0 2px;padding:6px 14px;background:#fff;border:1px solid #dcebe0;border-radius:999px;color:var(--hijau-terang);text-decoration:none;font-weight:700}
   footer{text-align:center;color:var(--redup);font-size:14px;padding:8px 16px 32px;line-height:1.7}
   footer a{color:var(--hijau-terang);text-decoration:none}
 </style>
@@ -32,7 +32,7 @@
 </head>
 <body>
 <header>
-  <span class="lencana">Mainnet &middot; Build 123</span>
+  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 123</span>
   <h1>ELNUX</h1>
   <p>Dompet Lightning self-custodial untuk Nusacoin (NUX) di jaringan utama. Tanpa kustodian: frasa cadanganmu adalah satu-satunya kunci dompetmu.</p>
 </header>
@@ -42,32 +42,28 @@
     <h2>Unduh ELNUX</h2>
     <div class="unduh">
       <h3>ARM64 (arm64-v8a)</h3>
-      <p>Kebanyakan HP Android modern &middot; 50 MB</p>
-      <a class="tombol" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-123/elnux-arm64-v8a.apk">Unduh APK</a>
-      <code class="sha">SHA-256: 00b5464c9c4b2d290276d83c7881cb1c87f189e7ef52ddf0252144b69740972e</code>
+      <p>Kebanyakan HP Android modern &middot; <span id="ukuran-arm64">50 MB</span></p>
+      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-123/elnux-arm64-v8a.apk">Unduh APK</a>
+      <code class="sha" id="sha-arm64">SHA-256: 00b5464c9c4b2d290276d83c7881cb1c87f189e7ef52ddf0252144b69740972e</code>
     </div>
     <div class="unduh">
       <h3>ARM 32-bit (armeabi-v7a)</h3>
-      <p>HP Android lama &middot; 44 MB</p>
-      <a class="tombol" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-123/elnux-armeabi-v7a.apk">Unduh APK</a>
-      <code class="sha">SHA-256: 465cc6a4f1b086e8a0b3ece38ab609c2948a11a9a8e51f27385bb5fe8e0d9a96</code>
+      <p>HP Android lama &middot; <span id="ukuran-v7a">44 MB</span></p>
+      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-123/elnux-armeabi-v7a.apk">Unduh APK</a>
+      <code class="sha" id="sha-v7a">SHA-256: 465cc6a4f1b086e8a0b3ece38ab609c2948a11a9a8e51f27385bb5fe8e0d9a96</code>
     </div>
     <div class="unduh">
       <h3>x86_64</h3>
-      <p>Emulator &amp; HP x86 &middot; 56 MB</p>
-      <a class="tombol" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-123/elnux-x86_64.apk">Unduh APK</a>
-      <code class="sha">SHA-256: 656901e16ab0f6e517209a5fb6afa34b0853dac23743a883e1cb17290c579a0e</code>
+      <p>Emulator &amp; HP x86 &middot; <span id="ukuran-x64">56 MB</span></p>
+      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-123/elnux-x86_64.apk">Unduh APK</a>
+      <code class="sha" id="sha-x64">SHA-256: 656901e16ab0f6e517209a5fb6afa34b0853dac23743a883e1cb17290c579a0e</code>
     </div>
   </div>
   <div class="kartu">
-    <h2>Apa yang baru &mdash; Build 123</h2>
-    <ul>
-      <li>Perbaikan crash saat dibuka: Build 122 crash (ClassNotFoundException: ElnuxApplication) karena nama komponen di manifest ditulis relatif dan ikut namespace baru; kini keempat nama ditulis lengkap.</li>
-      <li>Tokow, Sewa Channel di Jelajah, dan Mode Offline produksi.</li>
-      <li>Gerbang persetujuan privasi saat instal baru.</li>
-      <li>Kurs NUX/IDR langsung dari CoinPaprika.</li>
-      <li>Instal menimpa Build 122 yang crash, tidak perlu uninstall.</li>
-    </ul>
+    <h2>Apa yang baru &mdash; <span id="judul-build">Build 123</span></h2>
+    <ul id="catatan"><li>Build 122 crash saat dibuka (ClassNotFoundException: ElnuxApplication) karena nama komponen di manifest ditulis relatif dan ikut namespace baru; kini keempat nama ditulis lengkap</li>
+      <li>Isi lainnya sama dengan Build 122: Tokow, Sewa Channel di Jelajah, Mode Offline produksi, gerbang privasi, kurs NUX/IDR langsung dari CoinPaprika</li>
+      <li>Instal menimpa Build 122 yang crash, tidak perlu uninstall</li></ul>
   </div>
   <div class="kartu">
     <h2>Cara memasang</h2>
@@ -75,7 +71,7 @@
       <li>Unduh APK yang cocok dengan HP-mu (ARM64 untuk kebanyakan HP).</li>
       <li>Buka berkasnya dan izinkan pemasangan dari sumber ini bila diminta.</li>
       <li>Instal baru: pulihkan dompet dari frasa cadanganmu.</li>
-      <li>Bila sebelumnya memakai Build 122 yang crash: instal menimpa saja, tidak perlu uninstall.</li>
+      <li>Bila memperbarui dari build lama: instal menimpa saja, tidak perlu uninstall.</li>
     </ol>
   </div>
   <div class="catatan">Halaman ini hanya menampilkan build mainnet. Build testnet tidak ditampilkan di sini.</div>
