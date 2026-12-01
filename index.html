@@ -5,21 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nusanian</title>
 <style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1c2b1a; background: #f6fbf3; margin: 0; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; background: #fff; }
-  h1 { color: #1b7a2e; }
-  a { color: #1b7a2e; }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;font-family:'Baloo 2',system-ui,-apple-system,'Segoe UI',sans-serif;color:#fff;background:linear-gradient(165deg,#052e22 0%,#14532d 55%,#16a34a 100%);display:flex;align-items:center;justify-content:center;padding:32px 18px;position:relative;overflow-x:hidden}
+  body::before,body::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;pointer-events:none}
+  body::before{width:340px;height:340px;background:#4ade80;top:-90px;right:-70px}
+  body::after{width:300px;height:300px;background:#facc15;bottom:-110px;left:-80px;opacity:.22}
+  main{position:relative;width:100%;max-width:560px;text-align:center}
+  h1{margin:0;font-size:46px;line-height:1.1;letter-spacing:.5px}
+  .sub{margin:10px 0 34px;color:#d1fae5;font-size:17px}
+  .chip{display:flex;align-items:center;gap:14px;text-align:left;text-decoration:none;background:rgba(255,255,255,.96);color:#14532d;border-radius:999px;padding:16px 22px;margin:0 0 14px;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:transform .15s ease,box-shadow .15s ease}
+  .chip:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.24)}
+  .chip b{display:block;font-size:18px;line-height:1.25}
+  .chip span{display:block;font-size:14px;color:#5b6b60;line-height:1.4}
+  .chip .panah{margin-left:auto;font-size:22px;color:#16a34a;flex-shrink:0}
+  footer{margin-top:30px;font-size:13px;color:rgba(255,255,255,.75)}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 <main>
 <h1>Nusanian</h1>
-<p>Dokumen publik Nusanian.</p>
-<ul>
-  <li><a href="elnux/">Unduh ELNUX</a> &mdash; dompet Lightning Nusacoin (mainnet)</li>
-  <li><a href="nukids/">Unduh NuKids</a> &mdash; dompet NUX untuk anak sekolah</li>
-  <li><a href="nukids/privasi.html">Kebijakan Privasi NuKids</a></li>
-</ul>
+<p class="sub">Dokumen publik Nusanian.</p>
+<a class="chip" href="elnux/"><span><b>Unduh ELNUX</b><span>Dompet Lightning Nusacoin (mainnet)</span></span><span class="panah">&rarr;</span></a>
+<a class="chip" href="nukids/"><span><b>Unduh NuKids</b><span>Dompet NUX untuk anak sekolah</span></span><span class="panah">&rarr;</span></a>
+<a class="chip" href="nukids/privasi.html"><span><b>Kebijakan Privasi NuKids</b><span>Dokumen privasi aplikasi NuKids</span></span><span class="panah">&rarr;</span></a>
+<footer>Dibangun di atas Nusachain</footer>
 </main>
 </body>
 </html>
