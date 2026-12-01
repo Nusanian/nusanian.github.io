@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unduh NuKids — Dompet NUX untuk Anak Sekolah</title>
+<style>
+  :root{--hijau:#0c3b2e;--hijau-terang:#16a34a;--emas:#eab308;--bg:#f4f8f4;--teks:#1a2e22;--redup:#5b6b60}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Baloo 2',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--teks)}
+  header{background:linear-gradient(160deg,#0c3b2e,#14532d 60%,#166534);color:#fff;padding:36px 20px 30px;text-align:center}
+  header h1{margin:0;font-size:34px;line-height:1.15}
+  header p{margin:10px auto 0;max-width:560px;color:#d1fae5;font-size:17px;line-height:1.5}
+  main{max-width:720px;margin:-18px auto 0;padding:0 16px 40px}
+  .kartu{background:#fff;border-radius:18px;box-shadow:0 6px 24px rgba(12,59,46,.12);padding:24px;margin:0 0 18px}
+  .kartu h2{margin:0 0 12px;font-size:22px}
+  .kartu h3{margin:0 0 4px;font-size:18px}
+  .kartu p{margin:0 0 12px;line-height:1.55;color:#33473a}
+  .lencana{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+  .unduh{border:1px solid #dcebe0;border-radius:14px;padding:16px;margin:0 0 12px}
+  .unduh p{margin:2px 0 10px;color:var(--redup);font-size:15px}
+  .tombol{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:17px;padding:13px;border-radius:12px;background:var(--emas);color:#1a2e22}
+  code.sha{display:block;margin-top:10px;font-size:11px;word-break:break-all;background:#f1f5f1;border-radius:8px;padding:8px;color:#33473a}
+  ul,ol{line-height:1.65;color:#33473a;padding-left:22px;margin:0}
+  li{margin-bottom:6px}
+  .catatan{background:#fefce8;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.55;color:#713f12}
+  .kembali{display:inline-block;margin:14px 0 0;color:var(--hijau-terang);text-decoration:none;font-weight:700}
+  footer{text-align:center;color:var(--redup);font-size:14px;padding:8px 16px 32px;line-height:1.7}
+  footer a{color:var(--hijau-terang);text-decoration:none}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <span class="lencana">Build 2032</span>
+  <h1>NuKids</h1>
+  <p>Dompet NUX untuk anak sekolah. Terhubung ke server sekolah, saldo tampil dalam nusan, dan hadiah dari game NuCatch bisa langsung diklaim ke dompet ini.</p>
+</header>
+<main>
+  <a class="kembali" href="../">&larr; Semua aplikasi</a>
+  <div class="kartu" style="margin-top:14px">
+    <h2>Unduh NuKids</h2>
+    <div class="unduh">
+      <h3>ARM64 (arm64-v8a)</h3>
+      <p>Kebanyakan HP Android modern &middot; 27 MB</p>
+      <a class="tombol" href="https://catchnux.taobot.org/nukids/nukids-arm64-v8a.apk">Unduh APK</a>
+      <code class="sha">SHA-256: 2521bacf43bb03e83df41e44204cc81ffe7f47eb0d57b895306801a9b1f5161d</code>
+    </div>
+    <div class="unduh">
+      <h3>x86_64</h3>
+      <p>Emulator &amp; HP x86 &middot; 30 MB</p>
+      <a class="tombol" href="https://catchnux.taobot.org/nukids/nukids-x86_64.apk">Unduh APK</a>
+      <code class="sha">SHA-256: be3ca9635733f4055db253d03863978ca80436d6332b6d59e9ee518dfaba3802</code>
+    </div>
+  </div>
+  <div class="kartu">
+    <h2>Apa yang baru &mdash; Build 2032</h2>
+    <ul>
+      <li>Persetujuan privasi saat instal baru.</li>
+      <li>Deeplink catatan: catatan dari NuCatch terisi otomatis di layar Terima.</li>
+      <li>Sebelumnya (Build 2031): getar 1 detik saat kirim berhasil, dan langganan topik info FCM per sekolah.</li>
+    </ul>
+  </div>
+  <div class="kartu">
+    <h2>Cara memasang</h2>
+    <ol>
+      <li>Unduh APK yang cocok dengan HP-mu (ARM64 untuk kebanyakan HP).</li>
+      <li>Buka berkasnya dan izinkan pemasangan dari sumber ini bila diminta.</li>
+      <li>Buka aplikasi dan ikuti aktivasi dengan kode dari sekolahmu.</li>
+    </ol>
+  </div>
+  <div class="catatan">Kunci dompet tersimpan aman di HP. Bila HP hilang, saldo tidak bisa dipulihkan &mdash; jaga HP-mu baik-baik.</div>
+</main>
+<footer>
+  <a href="https://nusanian.github.io/nukids/privasi.html">Kebijakan Privasi NuKids</a><br>
+  <a href="../">&larr; Kembali ke semua aplikasi</a>
+</footer>
+</body>
+</html>
