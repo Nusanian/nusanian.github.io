@@ -32,7 +32,7 @@
 </head>
 <body>
 <header>
-  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 127</span>
+  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 131</span>
   <h1>ELNUX</h1>
   <p>Dompet Lightning self-custodial untuk Nusacoin (NUX) di jaringan utama. Tanpa kustodian: frasa cadanganmu adalah satu-satunya kunci dompetmu.</p>
 </header>
@@ -42,29 +42,30 @@
     <h2>Unduh ELNUX</h2>
     <div class="unduh">
       <h3>ARM64 (arm64-v8a)</h3>
-      <p>Kebanyakan HP Android modern &middot; <span id="ukuran-arm64">50 MB</span></p>
-      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-127/elnux-arm64-v8a.apk">Unduh APK</a>
-      <code class="sha" id="sha-arm64">SHA-256: 8d9e8bcf31394fbfa9181387ad75a528d4277d544b54a68ebfbcfa96ebd2e5cb</code>
+      <p>Kebanyakan HP Android modern &middot; <span id="ukuran-arm64">52 MB</span></p>
+      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-131/elnux-arm64-v8a.apk">Unduh APK</a>
+      <code class="sha" id="sha-arm64">SHA-256: 832eab90f163425329ad83268c42c1eaf939bdc16f2776501d86aecdac83cad3</code>
     </div>
     <div class="unduh">
       <h3>ARM 32-bit (armeabi-v7a)</h3>
-      <p>HP Android lama &middot; <span id="ukuran-v7a">44 MB</span></p>
-      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-127/elnux-armeabi-v7a.apk">Unduh APK</a>
-      <code class="sha" id="sha-v7a">SHA-256: 99d20e6eb6d3aabea6ed9ef4ae449fca97886894a0d4171588177f8ff0783750</code>
+      <p>HP Android lama &middot; <span id="ukuran-v7a">45 MB</span></p>
+      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-131/elnux-armeabi-v7a.apk">Unduh APK</a>
+      <code class="sha" id="sha-v7a">SHA-256: 582f4ff5a605ebb9cd328fad4714ca20c20dec79554c63c03f35873322d6d097</code>
     </div>
     <div class="unduh">
       <h3>x86_64</h3>
-      <p>Emulator &amp; HP x86 &middot; <span id="ukuran-x64">56 MB</span></p>
-      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-127/elnux-x86_64.apk">Unduh APK</a>
-      <code class="sha" id="sha-x64">SHA-256: 3d45baa325749ca9be7f3ca72a26a38e9b115fa8402eef9a6f5fab14d081d043</code>
+      <p>Emulator &amp; HP x86 &middot; <span id="ukuran-x64">57 MB</span></p>
+      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-131/elnux-x86_64.apk">Unduh APK</a>
+      <code class="sha" id="sha-x64">SHA-256: 03577ac9d39d0ac74b296971ded5b22603cdeb08f6a70325f2bc89fe816b39b1</code>
     </div>
   </div>
   <div class="kartu">
-    <h2>Apa yang baru &mdash; <span id="judul-build">Build 127</span></h2>
-    <ul id="catatan"><li>Dompet on-chain: deposit masuk sudah bisa dipakai sejak 1 konfirmasi; petunjuk gaya NusaCore menyarankan 6 konfirmasi</li>
-      <li>Terima: tampilkan &#x27;Bisa diterima&#x27; + peringatan bila nominal melebihi ruang terima; ruang terima per channel tampil di Kelola Channel</li>
-      <li>Kirim &amp; Kelola Channel: baris Dicadangkan + dialog cadangan; Bagikan Log punya pilihan Disensor (bawaan) / Lengkap + penjaga invoice-sendiri</li>
-      <li>Konteks offline jembatan menuntut tautan hidup + label Mode Offline di layar Terima</li>
+    <h2>Apa yang baru &mdash; <span id="judul-build">Build 131</span></h2>
+    <ul id="catatan"><li>Terima: pilihan masa berlaku invoice 1 jam / 26 jam / 2 hari (invoice buyer NuxP2P minimal 26 jam)</li>
+      <li>Status koneksi LSP di pil Beranda: kuning saat peer LSP putus</li>
+      <li>FCM: notifikasi pembayaran menunggu saat HTLC tertahan di LSP</li>
+      <li>Pencegahan kehilangan channel: peringatan restore nominal persis + peringatan restore menghapus dompet aktif, layar keamanan dana, alur pindah HP yang aman, edukasi channel besar pertama</li>
+      <li>Pemulihan saldo channel: deteksi channel yatim, sapu lokal, layar pemulihan</li>
       <li>Ikon launcher tetap hijau khas mainnet</li></ul>
   </div>
   <div class="kartu">
