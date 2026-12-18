@@ -32,7 +32,7 @@
 </head>
 <body>
 <header>
-  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 143</span>
+  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 144</span>
   <h1>ELNUX</h1>
   <p>Dompet Lightning self-custodial untuk Nusacoin (NUX) di jaringan utama. Tanpa kustodian: frasa cadanganmu adalah satu-satunya kunci dompetmu.</p>
 </header>
@@ -43,26 +43,26 @@
     <div class="unduh">
       <h3>ARM64 (arm64-v8a)</h3>
       <p>Kebanyakan HP Android modern &middot; <span id="ukuran-arm64">52 MB</span></p>
-      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-143/elnux-arm64-v8a.apk">Unduh APK</a>
-      <code class="sha" id="sha-arm64">SHA-256: 0a3a4cad85fd09c4a71a2a5c8eec379b22995ab1fa12f2cf9ffebd106e8c9612</code>
+      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-144/elnux-arm64-v8a.apk">Unduh APK</a>
+      <code class="sha" id="sha-arm64">SHA-256: 03c9337479f5b8d3cfc2f33de3ef0daf277eb41ae3994732786b6b7064ba2648</code>
     </div>
     <div class="unduh">
       <h3>ARM 32-bit (armeabi-v7a)</h3>
       <p>HP Android lama &middot; <span id="ukuran-v7a">45 MB</span></p>
-      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-143/elnux-armeabi-v7a.apk">Unduh APK</a>
-      <code class="sha" id="sha-v7a">SHA-256: 2f39e6b6db9d7d9466f7d7f526fd16aaae80b7ee6b1fc28b3f4aa0f11e0cbbe9</code>
+      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-144/elnux-armeabi-v7a.apk">Unduh APK</a>
+      <code class="sha" id="sha-v7a">SHA-256: 274ff4450e54f25fab8c8773dbf58062c2350bea9e6dc8ff0b7192305a886204</code>
     </div>
     <div class="unduh">
       <h3>x86_64</h3>
       <p>Emulator &amp; HP x86 &middot; <span id="ukuran-x64">58 MB</span></p>
-      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-143/elnux-x86_64.apk">Unduh APK</a>
-      <code class="sha" id="sha-x64">SHA-256: 94fb8673077d8897f683ddb51c153f271fb5b7043449535ae5dcefbd568687a9</code>
+      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-144/elnux-x86_64.apk">Unduh APK</a>
+      <code class="sha" id="sha-x64">SHA-256: b0706c12347452904bcafca63bfdb7a53c595710377bbb95ce43beba464c3995</code>
     </div>
   </div>
   <div class="kartu">
-    <h2>Apa yang baru &mdash; <span id="judul-build">Build 143</span></h2>
-    <ul id="catatan"><li>Pilihan masa berlaku invoice Terima 26 jam diganti 30 jam: gateway NuxP2P mensyaratkan sisa masa berlaku minimal 26 jam saat invoice dikirim, jadi pilihan tepat 26 jam selalu basi beberapa detik sesudah dibuat</li>
-      <li>Pilihan 30 jam memberi buffer 4 jam untuk menempel dan mengirim invoice; pilihan 1 jam dan 2 hari tidak berubah</li></ul>
+    <h2>Apa yang baru &mdash; <span id="judul-build">Build 144</span></h2>
+    <ul id="catatan"><li>Pemilihan jalur invoice (reguler/JIT/tahan) dan angka &quot;Bisa diterima&quot; kini dinilai dari ruang terima channel terbesar, bukan total gabungan semua channel</li>
+      <li>Total gabungan menyesatkan untuk nominal besar karena satu pembayaran masuk lewat satu channel, bukan dibagi — invoice besar yang dulu bisa gagal NO_ROUTE kini diarahkan ke jalur yang benar sejak awal</li></ul>
   </div>
   <div class="kartu">
     <h2>Cara memasang</h2>
