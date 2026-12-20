@@ -14,7 +14,8 @@ Sumber kebenaran:
 
 Halaman tidak pernah diambil dari nol: skrip hanya mengganti isi
 elemen bertanda id (lencana-versi, judul-build, unduh-*, sha-*,
-ukuran-*, catatan). Bila unduhan gagal, keluar 1 tanpa mengubah apa pun.
+ukuran-*, catatan). Bila satu sisi gagal diunduh, sisi itu dilewati dengan peringatan dan
+sisi lain tetap diperbarui; keluar 1 hanya bila kedua sisi gagal.
 """
 import argparse
 import hashlib
@@ -105,10 +106,6 @@ def daftar_catatan(teks_catatan):
     for baris in baris_semua:
         if baris.startswith("- "):
             baris = baris[2:].strip()
-        # Butir ikon launcher (oranye testnet / hijau mainnet) sudah lewat
-        # masanya — jangan tampilkan lagi di halaman unduh.
-        if "ikon launcher" in baris.lower():
-            continue
         butir.append("<li>{}</li>".format(html.escape(baris)))
     return "\n      ".join(butir)
 
@@ -186,8 +183,19 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=".")
     args = parser.parse_args()
-    berubah = perbarui_elnux(args.root) | perbarui_nukids(args.root)
+    berubah = False
+    gagal = []
+    for nama, fungsi in [("ELNUX", perbarui_elnux), ("NuKids", perbarui_nukids)]:
+        try:
+            berubah = fungsi(args.root) or berubah
+        except SystemExit as e:
+            # Satu sisi mati (mis. update.json NuKids 404 selama VPS
+            # belum pulih) tidak boleh memblokir commit sisi lain.
+            print(f"  PERINGATAN: {nama} dilewati: {e}")
+            gagal.append(nama)
     print("ADA PERUBAHAN" if berubah else "TIDAK ADA PERUBAHAN")
+    if len(gagal) == 2:
+        raise SystemExit("GAGAL: kedua sisi tidak bisa diperbarui")
 
 
 if __name__ == "__main__":
