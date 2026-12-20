@@ -106,6 +106,10 @@ def daftar_catatan(teks_catatan):
     for baris in baris_semua:
         if baris.startswith("- "):
             baris = baris[2:].strip()
+        # Butir ikon launcher (oranye testnet / hijau mainnet) sudah lewat
+        # masanya — jangan tampilkan lagi di halaman unduh.
+        if "ikon launcher" in baris.lower():
+            continue
         butir.append("<li>{}</li>".format(html.escape(baris)))
     return "\n      ".join(butir)
 
