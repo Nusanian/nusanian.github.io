@@ -32,7 +32,7 @@
 </head>
 <body>
 <header>
-  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 144</span>
+  <span class="lencana" id="lencana-versi">Mainnet &middot; Build 146</span>
   <h1>ELNUX</h1>
   <p>Dompet Lightning self-custodial untuk Nusacoin (NUX) di jaringan utama. Tanpa kustodian: frasa cadanganmu adalah satu-satunya kunci dompetmu.</p>
 </header>
@@ -42,27 +42,27 @@
     <h2>Unduh ELNUX</h2>
     <div class="unduh">
       <h3>ARM64 (arm64-v8a)</h3>
-      <p>Kebanyakan HP Android modern &middot; <span id="ukuran-arm64">52 MB</span></p>
-      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-144/elnux-arm64-v8a.apk">Unduh APK</a>
-      <code class="sha" id="sha-arm64">SHA-256: 03c9337479f5b8d3cfc2f33de3ef0daf277eb41ae3994732786b6b7064ba2648</code>
+      <p>Kebanyakan HP Android modern &middot; <span id="ukuran-arm64">51 MB</span></p>
+      <a class="tombol" id="unduh-arm64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-146/elnux-arm64-v8a.apk">Unduh APK</a>
+      <code class="sha" id="sha-arm64">SHA-256: c89b29f9148c0f4ff8d5d1024857ef4d124e1b64855987a25970e8121e04fc00</code>
     </div>
     <div class="unduh">
       <h3>ARM 32-bit (armeabi-v7a)</h3>
       <p>HP Android lama &middot; <span id="ukuran-v7a">45 MB</span></p>
-      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-144/elnux-armeabi-v7a.apk">Unduh APK</a>
-      <code class="sha" id="sha-v7a">SHA-256: 274ff4450e54f25fab8c8773dbf58062c2350bea9e6dc8ff0b7192305a886204</code>
+      <a class="tombol" id="unduh-v7a" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-146/elnux-armeabi-v7a.apk">Unduh APK</a>
+      <code class="sha" id="sha-v7a">SHA-256: 04d77117f90ff9e78ae597ff767a95fe267e45b40c6790ab90318534b6c2f6af</code>
     </div>
     <div class="unduh">
       <h3>x86_64</h3>
-      <p>Emulator &amp; HP x86 &middot; <span id="ukuran-x64">58 MB</span></p>
-      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-144/elnux-x86_64.apk">Unduh APK</a>
-      <code class="sha" id="sha-x64">SHA-256: b0706c12347452904bcafca63bfdb7a53c595710377bbb95ce43beba464c3995</code>
+      <p>Emulator &amp; HP x86 &middot; <span id="ukuran-x64">57 MB</span></p>
+      <a class="tombol" id="unduh-x64" href="https://github.com/Nusanian/nux-wallet/releases/download/build-mainnet-146/elnux-x86_64.apk">Unduh APK</a>
+      <code class="sha" id="sha-x64">SHA-256: dee6dbd2576663ae3f824b7bc1130e6ee9f43d4cd2ba66582d93cc18c4508ef4</code>
     </div>
   </div>
   <div class="kartu">
-    <h2>Apa yang baru &mdash; <span id="judul-build">Build 144</span></h2>
-    <ul id="catatan"><li>Pemilihan jalur invoice (reguler/JIT/tahan) dan angka &quot;Bisa diterima&quot; kini dinilai dari ruang terima channel terbesar, bukan total gabungan semua channel</li>
-      <li>Total gabungan menyesatkan untuk nominal besar karena satu pembayaran masuk lewat satu channel, bukan dibagi — invoice besar yang dulu bisa gagal NO_ROUTE kini diarahkan ke jalur yang benar sejak awal</li></ul>
+    <h2>Apa yang baru &mdash; <span id="judul-build">Build 146</span></h2>
+    <ul id="catatan"><li>Pemeriksaan pemulihan di mode offline kini benar-benar menyambung ke port LSP, bukan hanya mengecek DNS</li>
+      <li>Sebelumnya, bila server LSP mati tetapi internet hidup, aplikasi salah membaca sudah pulih lalu berputar splash-gagal-offline; sekarang ia tetap tenang di mode offline sampai LSP benar-benar menjawab</li></ul>
   </div>
   <div class="kartu">
     <h2>Cara memasang</h2>
